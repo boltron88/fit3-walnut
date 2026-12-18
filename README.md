@@ -29,6 +29,30 @@ and none can be: they are not ours to redistribute.
 - **Galaxy Fit3** - Samsung Electronics; this project is not affiliated with
   or endorsed by Samsung.
 
+## Target and status
+
+Made for personal use, centred on **Pokémon Polished Crystal** (a Crystal
+hack) running on the author's own Fit3, and shared as-is in case it is useful
+to others - not as a general-purpose emulator distribution. No ROMs are
+included and none will be.
+
+## Limitations
+
+- **Single touch only.** The Fit3 panel reports one finger, so there are no
+  diagonals and no simultaneous presses (e.g. A plus a direction): one D-pad or
+  button at a time.
+- **No sound.** Audio is compiled out of the core; the app is silent.
+- **No link cable / multiplayer.**
+- **Fast, not cycle-accurate emulation.** Most games run, but timing-sensitive
+  code can glitch: blargg's `cpu_instrs` and `instr_timing` pass, `mem_timing`
+  does not, and the mooneye / SameSuite timing suites do not pass.
+- **Speed is game-dependent**: roughly 28 fps in Crystal's overworld on the
+  device (paced at 59.7 Hz with frame skipping), lower in battle animations
+  and static dialogue; some games run below full speed.
+- The 160x144 screen is scaled 1.5x to the watch's 240x216.
+- ROMs must use a mapper the core supports (MBC1/2/3/5 family); saves are
+  512 B to 128 KB.
+
 ## Building
 
 Build with the toolkit's `.f3x` builder:
